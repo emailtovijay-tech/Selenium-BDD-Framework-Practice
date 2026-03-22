@@ -1,0 +1,188 @@
+2025-11-20 18:33:57 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 18:34:02 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-20 18:34:02 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-20 18:34:07 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-20 18:34:07 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-20 18:34:08 INFO  Utilites.LoggerUtil - Closing the dialog
+2025-11-20 18:34:09 ERROR Utilites.LoggerUtil - Not found the user icon
+2025-11-20 18:34:12 INFO  Utilites.LoggerUtil - Click on Logout option
+2025-11-20 18:34:15 INFO  Utilites.LoggerUtil - After Logout, Login screen is showing
+2025-11-20 18:34:21 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 18:34:26 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-20 18:34:26 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-20 18:34:31 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-20 18:34:32 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-20 18:38:15 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 18:38:20 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-20 18:38:20 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-20 18:38:25 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-20 18:38:26 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-20 18:38:27 INFO  Utilites.LoggerUtil - Closing the dialog
+2025-11-20 18:38:29 INFO  Utilites.LoggerUtil - Not found the user icon
+2025-11-20 18:38:32 INFO  Utilites.LoggerUtil - Click on Logout option
+2025-11-20 18:38:34 INFO  Utilites.LoggerUtil - After Logout, Login screen is showing
+2025-11-20 18:38:37 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 18:38:42 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-20 18:38:42 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-20 18:38:47 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-20 18:38:47 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-20 20:13:58 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 20:14:03 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-20 20:14:03 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-20 20:14:08 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-20 20:14:10 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-20 20:14:12 INFO  Utilites.LoggerUtil - Closing the dialog
+2025-11-20 20:14:14 INFO  Utilites.LoggerUtil - Not found the user icon
+2025-11-20 20:14:15 INFO  Utilites.LoggerUtil - Click on Logout option
+2025-11-20 20:14:18 INFO  Utilites.LoggerUtil - After Logout, Login screen is showing
+2025-11-20 20:14:24 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 20:14:29 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-20 20:14:29 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-20 20:14:34 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-20 20:14:35 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-20 20:16:24 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 20:21:59 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 20:22:04 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-20 20:22:04 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-20 20:22:10 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-20 20:22:10 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-20 20:22:11 INFO  Utilites.LoggerUtil - Closing the dialog
+2025-11-20 20:22:12 INFO  Utilites.LoggerUtil - Not found the user icon
+2025-11-20 20:22:15 INFO  Utilites.LoggerUtil - Click on Logout option
+2025-11-20 20:22:17 INFO  Utilites.LoggerUtil - After Logout, Login screen is showing
+2025-11-20 20:22:21 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 20:22:26 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-20 20:22:27 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-20 20:22:32 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-20 20:22:32 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-20 20:22:37 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 20:28:05 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 20:28:10 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-20 20:28:10 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-20 20:28:15 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-20 20:28:16 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-20 20:28:18 INFO  Utilites.LoggerUtil - Closing the dialog
+2025-11-20 20:28:19 INFO  Utilites.LoggerUtil - Not found the user icon
+2025-11-20 20:28:19 INFO  Utilites.LoggerUtil - Click on Logout option
+2025-11-20 20:28:21 INFO  Utilites.LoggerUtil - After Logout, Login screen is showing
+2025-11-20 20:28:26 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 20:28:31 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-20 20:28:31 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-20 20:28:36 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-20 20:28:37 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-20 20:28:42 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 20:33:18 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 20:33:23 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-20 20:33:23 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-20 20:33:29 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-20 20:33:29 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-20 20:33:34 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 20:36:55 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 20:37:00 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-20 20:37:00 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-20 20:37:05 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-20 20:37:05 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-20 20:37:11 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 20:40:56 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 20:41:01 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-20 20:41:01 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-20 20:41:06 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-20 20:41:07 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-20 20:41:12 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 20:48:16 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 20:48:21 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-20 20:48:22 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-20 20:48:27 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-20 20:48:27 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-20 20:48:33 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 20:49:49 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 20:49:55 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-20 20:49:55 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-20 20:50:00 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-20 20:50:00 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-20 20:50:06 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-20 20:50:06 INFO  Utilites.LoggerUtil - User is taking data from excel
+2025-11-24 19:38:37 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-24 19:38:42 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-24 19:38:43 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-24 19:38:48 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-24 19:38:49 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-24 19:38:53 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-24 19:38:53 INFO  Utilites.LoggerUtil - User is taking data from excel
+2025-11-24 19:46:13 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-24 19:46:18 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-24 19:46:18 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-24 19:46:23 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-24 19:46:25 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-24 19:46:32 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-24 19:46:32 INFO  Utilites.LoggerUtil - User is taking data from excel
+2025-11-25 00:16:22 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-25 00:16:27 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-25 00:16:27 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-25 00:16:32 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-25 00:16:32 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-25 00:16:37 INFO  Utilites.LoggerUtil - Closing the dialog
+2025-11-25 00:16:38 INFO  Utilites.LoggerUtil - Not found the user icon
+2025-11-25 00:16:39 INFO  Utilites.LoggerUtil - Click on Logout option
+2025-11-25 00:16:42 INFO  Utilites.LoggerUtil - After Logout, Login screen is showing
+2025-11-25 00:16:50 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-25 00:16:55 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-25 00:16:55 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-25 00:17:00 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-25 00:17:00 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-25 00:17:04 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-25 00:17:04 INFO  Utilites.LoggerUtil - User is taking data from excel
+2025-11-26 17:25:41 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-26 17:25:46 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-26 17:25:47 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-26 17:25:52 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-26 17:25:53 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-26 17:26:00 INFO  Utilites.LoggerUtil - Closing the dialog
+2025-11-26 17:26:01 INFO  Utilites.LoggerUtil - Not found the user icon
+2025-11-26 17:26:02 INFO  Utilites.LoggerUtil - Click on Logout option
+2025-11-26 17:26:04 INFO  Utilites.LoggerUtil - After Logout, Login screen is showing
+2025-11-26 17:26:11 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-26 17:26:16 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-26 17:26:21 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-26 17:26:21 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-26 17:26:30 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-26 17:26:30 INFO  Utilites.LoggerUtil - User is taking data from excel
+2025-11-26 17:28:01 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-26 17:28:06 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-26 17:28:07 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-26 17:28:12 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-26 17:28:19 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-26 17:28:20 INFO  Utilites.LoggerUtil - Closing the dialog
+2025-11-26 17:28:21 INFO  Utilites.LoggerUtil - Not found the user icon
+2025-11-26 17:28:22 INFO  Utilites.LoggerUtil - Click on Logout option
+2025-11-26 17:28:24 INFO  Utilites.LoggerUtil - After Logout, Login screen is showing
+2025-11-26 17:28:30 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-26 17:28:35 INFO  Utilites.LoggerUtil - Login page is displayed
+2025-11-26 17:28:36 INFO  Utilites.LoggerUtil - Enter the credentials
+2025-11-26 17:28:41 INFO  Utilites.LoggerUtil - Click on Login button
+2025-11-26 17:28:51 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2025-11-26 17:29:15 INFO  Utilites.LoggerUtil - User hit the URL
+2025-11-26 17:29:15 INFO  Utilites.LoggerUtil - User is taking data from excel
+2026-02-23 17:28:06 INFO  Utilites.LoggerUtil - User hit the URL
+2026-02-23 17:28:11 INFO  Utilites.LoggerUtil - Login page is displayed
+2026-02-23 17:28:12 INFO  Utilites.LoggerUtil - Enter the credentials
+2026-02-23 17:28:17 INFO  Utilites.LoggerUtil - Click on Login button
+2026-02-23 17:28:24 INFO  Utilites.LoggerUtil - User hit the URL
+2026-02-23 17:28:29 INFO  Utilites.LoggerUtil - Login page is displayed
+2026-02-23 17:28:30 INFO  Utilites.LoggerUtil - Enter the credentials
+2026-02-23 17:28:35 INFO  Utilites.LoggerUtil - Click on Login button
+2026-02-23 17:28:42 INFO  Utilites.LoggerUtil - User hit the URL
+2026-02-23 17:28:42 INFO  Utilites.LoggerUtil - User is taking data from excel
+2026-02-23 17:34:10 INFO  Utilites.LoggerUtil - User hit the URL
+2026-02-23 17:34:15 INFO  Utilites.LoggerUtil - Login page is displayed
+2026-02-23 17:34:15 INFO  Utilites.LoggerUtil - Enter the credentials
+2026-02-23 17:34:20 INFO  Utilites.LoggerUtil - Click on Login button
+2026-02-23 17:34:31 INFO  Utilites.LoggerUtil - User hit the URL
+2026-02-23 17:34:31 INFO  Utilites.LoggerUtil - User is taking data from excel
+2026-03-15 16:33:50 INFO  Utilites.LoggerUtil - User hit the URL
+2026-03-15 16:33:56 INFO  Utilites.LoggerUtil - Login page is displayed
+2026-03-15 16:33:56 INFO  Utilites.LoggerUtil - Enter the credentials
+2026-03-15 16:34:01 INFO  Utilites.LoggerUtil - Click on Login button
+2026-03-15 16:34:08 INFO  Utilites.LoggerUtil - Dashboard screen is showing
+2026-03-15 16:34:17 INFO  Utilites.LoggerUtil - User hit the URL
+2026-03-15 16:34:17 INFO  Utilites.LoggerUtil - User is taking data from excel

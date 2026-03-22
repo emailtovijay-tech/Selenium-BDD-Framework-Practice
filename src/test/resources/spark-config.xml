@@ -1,0 +1,7 @@
+<configuration>
+    <theme>standard</theme>
+    <encoding>utf-8</encoding>
+    <documentTitle>Automation Report</documentTitle>
+    <reportName>UI Automation Report</reportName>
+    <timeStampFormat>dd-MM-yyyy HH:mm:ss</timeStampFormat>
+</configuration>
